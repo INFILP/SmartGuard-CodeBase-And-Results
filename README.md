@@ -1,6 +1,6 @@
 # SmartGuard
 
-This is a collection of experiments done for SmartGuard using modern deep learning models, including Google ViT, MobileNetV2, and a custom CNN. This repository contains training and evaluation notebooks, dataset utilities, and experiment results (metrics, plots, and saved weights).
+This is a collection of experiments done for SmartGuard using modern deep learning models, including Google ViT, MobileNetV2, EfficientNetB0, and a custom CNN. This repository contains training and evaluation notebooks, dataset utilities, and experiment results (metrics, plots, and saved weights).
 
 ## Repository structure
 
@@ -11,15 +11,15 @@ This is a collection of experiments done for SmartGuard using modern deep learni
     - `README.md`
   - `Evaluation Code Files/`
     - Notebooks to evaluate trained models (classification reports, confusion matrices, ROC curves)
-    - `EvalModel.ipynb`, `EvalModelGoogleVit.ipynb`, `EvalModelMobileNetV2.ipynb`
+    - `EvalModel.ipynb`, `EvalModelGoogleVit.ipynb`, `EvalModelMobileNetV2.ipynb`, `EvalModelEfficientNetB0.ipynb`
     - `README.md`
   - `Traning Code Files/`
     - Training notebooks and Python dependencies
-    - `smart-home-google-vit.ipynb`, `TFTrain.ipynb`, `TFTrainCustomModel.ipynb`
+    - `smart-home-google-vit.ipynb`, `TFTrain.ipynb`, `TFTrainCustomModel.ipynb`, `TFTrainEfficientNetB0.ipynb`
     - `requirements.txt`
 - `Results/`
   - Consolidated outputs for each experiment (training curves, confusion matrices, ROC curves)
-  - Includes subfolders for Custom CNN, Google Vitz, and MobileNetV2 (with fine‑tuning variants)
+  - Includes subfolders for Custom CNN, Google Vitz (base and fine-tuned), MobileNetV2 (base plus fine-tuned runs at 10/15/50 epochs, with saved weights), and EfficientNetB0 (fine-tuned 15 epochs with metrics and `best_model.h5`)
 
 ## Getting started
 
@@ -53,7 +53,7 @@ Open the training/evaluation notebooks under `Code/` and adjust any local paths.
 ## Notes
 
 - The folder name `Traning Code Files` is kept as‑is to match existing paths.
-- Models covered: Google ViT, MobileNetV2, and a Custom CNN. See notebooks for hyperparameters and settings.
+- Models covered: Google ViT, MobileNetV2, EfficientNetB0, and a Custom CNN. See notebooks for hyperparameters and settings.
 
 ## Contributing
 

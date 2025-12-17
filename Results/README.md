@@ -33,8 +33,14 @@ This folder collects artifacts produced by training and evaluation.
   - `classification_report.png`, `mobilenet_confusion_matrixs.png`, `ROC15Epochs.png`, `training_graph.png`
 
 - `MobileNetV2 Fine-Tuned 50 Epochs`
+
   - `best_model_50_epoch.h5`: best checkpoint
   - `classification_report.png`, `confusion_matrix.png`, `traning_graph.png`
+
+- `EfficientNetB0 Fine-Tuned 15 Epochs`
+
+  - `best_model.h5`: best checkpoint for the EfficientNetB0 run
+  - `Classification Report.png`, `confusion_matrix.png`, `ROC15Epochs.png`, `training graph.png`: evaluation plots plus training history
 
 ### Notes
 

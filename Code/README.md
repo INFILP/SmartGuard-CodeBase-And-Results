@@ -5,15 +5,15 @@ This folder contains scripts and notebooks for preparing the dataset, training m
 ### Structure
 
 - `Dataset Related Code Files`: dataset utilities, including the dataset split script
-- `Traning Code Files`: notebooks to train baseline, custom CNN, and Google ViT models
-- `Evaluation Code Files`: notebooks to evaluate trained models and produce reports/plots
+- `Traning Code Files`: notebooks to train baseline, custom CNN, Google ViT, and EfficientNetB0 models
+- `Evaluation Code Files`: notebooks to evaluate trained models and produce reports/plots (ViT, MobileNetV2, EfficientNetB0, etc.)
 
 ### Quickstart
 
 1. Prepare raw images/videos as class folders under `Dataset Related Code Files/ExtraDataset`.
 2. Split into Train/Test using the split script (see below).
-3. Train a model using a notebook from `Traning Code Files`.
-4. Evaluate using a notebook from `Evaluation Code Files`.
+3. Train a model (Custom CNN, Google ViT, MobileNetV2, EfficientNetB0, etc.) using a notebook from `Traning Code Files`.
+4. Evaluate using the matching notebook from `Evaluation Code Files`.
 5. Find artifacts under `Results/`.
 
 ### Dataset source
@@ -65,7 +65,7 @@ For detailed options and notes, see the subfolder README:
 
 Located in: `Traning Code Files`
 
-Includes notebooks to train different architectures (baseline TensorFlow/Keras models, a custom CNN, and a Google ViT-based model). Each notebook typically contains a setup section listing dependencies and paths.
+Includes notebooks to train different architectures (baseline TensorFlow/Keras models, a custom CNN, Google ViT, and EfficientNetB0 fine-tuning). Each notebook (e.g., `smart-home-google-vit.ipynb`, `TFTrainCustomModel.ipynb`, `TFTrainEfficientNetB0.ipynb`) lists dependencies and expected paths in its setup section.
 
 See details: `Traning Code Files/README.md`
 
@@ -73,6 +73,6 @@ See details: `Traning Code Files/README.md`
 
 Located in: `Evaluation Code Files`
 
-Includes notebooks to compute classification reports, confusion matrices, ROC curves, and sample predictions for trained models.
+Includes notebooks to compute classification reports, confusion matrices, ROC curves, and sample predictions for trained models (e.g., `EvalModelGoogleVit.ipynb`, `EvalModelMobileNetV2.ipynb`, `EvalModelEfficientNetB0.ipynb`).
 
 See details: `Evaluation Code Files/README.md`
